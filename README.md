@@ -13,7 +13,7 @@ every command you type *collapses* the wave function into concrete action.
 │   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄         Welcome, <you>                       │
 │  ▄█▀▀▀▀▀▀▀▀▀▀▀▀▀▀█▄        ~~~~~~~~~~~~~~~~~~~~~~~~~~           │
 │ ██    ◉      ◉    ██                                            │
-│ ██       ◡        ██       model   yout model                   │
+│ ██       ◡        ██       model   your model                   │
 │  ▀█▄▄▄▄▄▄▄▄▄▄▄▄▄▄█▀        cwd     ~/your-project               │
 │   ▐█▌  ▐█▌  ▐█▌  ▐█▌       billing ℏ-units · pay-per-collapse   │
 │   ▀█▌  ▐█▌  ▐█▌  ▐█▀       ──────────────────────────────────   │
